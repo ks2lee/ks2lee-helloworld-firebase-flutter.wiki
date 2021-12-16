@@ -42,4 +42,9 @@ git rebase --continue
 5. 메뉴 > Actions > Continue rebase 를 클릭한다.
 ```
 
+수정된 사항을 원격저장소에 강제로 올리기
+```bash
+git push --force
+```
+
 자세히 알아보기 : https://git-scm.com/book/ko/v2/Git-도구-히스토리-단장하기
