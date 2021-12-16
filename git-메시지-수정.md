@@ -41,3 +41,5 @@ git rebase --continue
 4. 우측 하단의 "Commit options"  를 클릭한 후에 메뉴에서 Amend latest commit 클릭하여 메시지를 수정한다.
 5. 메뉴 > Actions > Continue rebase 를 클릭한다.
 ```
+
+자세히 알아보기 : https://git-scm.com/book/ko/v2/Git-도구-히스토리-단장하기
